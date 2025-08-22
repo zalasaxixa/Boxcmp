@@ -1,0 +1,212 @@
+/* font family sairacondensed */
+@import url("https://fonts.googleapis.com/css2?family=Delius+Swash+Caps&family=Saira+Condensed:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+/* font family inter */
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+
+:root {
+  --color-primary: rgb(195, 8, 8);
+}
+html,
+body {
+  padding: 0;
+  margin: 0;
+  background-color: #e8e8e8;
+}
+
+
+
+nav {
+  background-image: url("/1/img/Boy-fight.jpg");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 800px;
+  width: 100%;
+  background-color: #e8e8e8;
+}
+
+a {
+  text-decoration: none;
+  color: white;
+}
+
+.navbar-nav {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: nowrap;
+  gap: 50px;
+}
+
+.logo {
+  margin-top: 45px;
+  margin-right: 200px;
+  font-size: 32px;
+}
+
+.img-logo {
+  filter: invert(19%) sepia(40%) saturate(3798%) hue-rotate(342deg)
+    brightness(100%) contrast(89%);
+}
+
+.text-logo {
+  font-weight: 700;
+  font-family: "Saira Condensed";
+}
+
+.navbar-sec {
+  display: flex;
+  gap: 40px;
+  margin-top: 55px;
+  font-family: "Saira Condensed";
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-speci {
+  background-color: red;
+  padding: 10px;
+  border-radius: 5px;
+  margin-top: -10px;
+}
+
+.title-main {
+  color: white;
+  font-size: 58px;
+  font-family: "Saira Condensed";
+  margin-top: -530px;
+  margin-left: 100px;
+  line-height: 80px;
+}
+
+.title-main span {
+  color: var(--color-primary);
+}
+
+.navbar-main {
+  margin-top: 250px;
+  margin-left: 250px;
+  margin-right: 250px;
+  background-color: white;
+  padding: 30px;
+  box-shadow: 1px 2px 3px rgb(0, 0, 0, 0.5);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 120px;
+}
+
+.navbar-main h1 {
+  font-family: "Saira Condensed";
+  color: var(--color-primary);
+}
+
+.navbar-main img {
+  margin-left: 10px;
+}
+
+.navbar-main .tropy-img {
+  margin-left: 20px;
+}
+
+.navbar-main .dumble-img {
+  margin-right: 10px;
+}
+
+.hero {
+  padding-left: 100px;
+  padding-right: 100px;
+  padding-top: 200px;
+}
+
+.rectangle {
+  width: 10px; /* Lebar persegi panjang */
+  height: 90px; /* Tinggi persegi panjang */
+  background-color: var(--color-primary); /* Warna biru */
+  border: 2px solid #2c3e50; /* Garis tepi */
+  margin: 20px auto; /* Pusatkan di halaman */
+  margin-left: 600px;
+  margin-top: 20px;
+}
+
+.hero img {
+  float: left;
+  border-radius: 10px;
+}
+
+.hero h1 {
+  margin-left: 600px;
+  margin-top: 60px;
+  font-size: 45px;
+  line-height: 50px;
+  font-family: "saira condensed";
+}
+
+.title-hero {
+  margin-top: -160px;
+  margin-left: 30px;
+}
+
+.hero p {
+  font-size: 16px;
+  margin-left: 600px;
+  text-align: justify;
+  margin-top: -20px;
+  font-family: "inter";
+  font-weight: 400;
+  color: #444343;
+}
+
+.hero button {
+  margin-top: 10px;
+  margin-left: 100px;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 10px 35px;
+  font-family: "saira condensed";
+  font-size: 12px;
+  border-radius: 10px;
+}
+
+footer {
+  margin-top: 200px;
+  background-color: black;
+  color: white;
+  padding-bottom: 20px;
+}
+
+footer h1 {
+  padding: 80px;
+  font-family: saira condensed;
+  font-size: 42px;
+  line-height: 50px;
+}
+
+footer h1 span {
+  color: var(--color-primary);
+}
+
+.footer-main {
+  display: flex;
+}
+
+.footer-icons {
+  margin-left: 520px;
+  margin-top: 100px;
+}
+
+.footer-icons .icon {
+  background-color: rgb(71, 62, 62);
+  border-radius: 30%;
+  padding: 10px;
+}
+
+.footer-txt {
+  color: white;
+  font-size: 16px;
+  margin-top: -40px;
+  justify-content: flex-end;
+  margin-right: 200px;
+  display: flex;
+  gap: 30px;
+  font-family: "inter";
+}
